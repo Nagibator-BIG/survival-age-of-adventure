@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="survival_age"
+version="1.0.0"
+displayName="Survival: Age of Adventure"
+description='''Расширение выживания: новые материалы, мечи, комплект брони и предметы для приключений.'''
+
+[[dependencies.survival_age]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.survival_age]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
